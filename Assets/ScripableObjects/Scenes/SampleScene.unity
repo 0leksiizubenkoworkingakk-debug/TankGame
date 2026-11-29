@@ -661,7 +661,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 446194, guid: 076ac0451e250f44eac3409bb2c2c5dc, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -4.46
+      value: 25.63
       objectReference: {fileID: 0}
     - target: {fileID: 446194, guid: 076ac0451e250f44eac3409bb2c2c5dc, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1580,6 +1580,11 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!4 &808370657 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8293719742699698646, guid: a47bbcd379a3bc448a1a2ff78c0b287a, type: 3}
+  m_PrefabInstance: {fileID: 1003492843}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -1653,8 +1658,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 903695665}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1667,7 +1672,7 @@ Transform:
   - {fileID: 1232620241}
   - {fileID: 601129592}
   - {fileID: 262002782}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 808370657}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1003492843
 PrefabInstance:
@@ -3219,7 +3224,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 8293719742699698646, guid: a47bbcd379a3bc448a1a2ff78c0b287a, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 903695666}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a47bbcd379a3bc448a1a2ff78c0b287a, type: 3}
 --- !u!114 &1097141514 stripped
@@ -3378,6 +3386,7 @@ MonoBehaviour:
   Player: {fileID: 2002103670}
   Enemyes:
   - {fileID: 416712296}
+  - {fileID: 0}
 --- !u!4 &1481337106
 Transform:
   m_ObjectHideFlags: 0
@@ -4442,7 +4451,6 @@ SceneRoots:
   - {fileID: 1003492843}
   - {fileID: 416712295}
   - {fileID: 2002103669}
-  - {fileID: 903695666}
   - {fileID: 1808802505}
   - {fileID: 771081170}
   - {fileID: 2021856638}
