@@ -16,7 +16,7 @@ namespace Classes.Scripts
         [SerializeField] private Button _attack;
         [SerializeField] private Button _change;
 
-        private void Start()
+        public void Start()
         {
             
             _attack.onClick.AddListener(AttackEnemy);
@@ -33,11 +33,16 @@ namespace Classes.Scripts
         private void ChangeWeapon()
         {
             _currentWeapon++;
-            if (_currentWeapon == _weapon.Count)
+            
+             // sword = 0
+             // bow = 1
+             // magic = 2
+             // ???? = 3
+             
+            if (_currentWeapon > _weapon.Count)
             {
                 _currentWeapon = 0;
             }
-            Debug.Log($"<color=#00FF00>Aктивна зброя  {_currentWeapon}</color>");
             Debug.Log($"<color=#00FF00>Aктивна зброя  {_weapon[_currentWeapon].Name}</color>");
         }
 
@@ -49,10 +54,15 @@ namespace Classes.Scripts
             
             
             
-            // if (_weapon[_currentWeapon] is IDamageble damageble)
-            // {
-            //     damageble.Damage();
-            // }
+            if (_weapon[_currentWeapon] is IDamageble damageble)
+            {
+                damageble.Damage();
+            }
+            
+            if (_weapon[_currentWeapon] is ICritical critical)
+            {
+                critical.SetCrDamage();
+            }
         }
     }
 }

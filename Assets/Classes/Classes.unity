@@ -119,11 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &91394831 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2772972754809145858, guid: 55f3bf89f9f1b7845be18eab03f26d9a, type: 3}
-  m_PrefabInstance: {fileID: 6043070786532685480}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &207098100
 GameObject:
   m_ObjectHideFlags: 0
@@ -1652,6 +1647,10 @@ PrefabInstance:
       propertyPath: _Damage
       value: 5
       objectReference: {fileID: 0}
+    - target: {fileID: 6552420373387495414, guid: 25e83f48d8069764ca3ce364667b9247, type: 3}
+      propertyPath: _CrDamage
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 7356355475567263755, guid: 25e83f48d8069764ca3ce364667b9247, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.2295
@@ -1716,6 +1715,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1140173407298389926, guid: 55f3bf89f9f1b7845be18eab03f26d9a, type: 3}
+      propertyPath: _Name
+      value: Sword
+      objectReference: {fileID: 0}
+    - target: {fileID: 1140173407298389926, guid: 55f3bf89f9f1b7845be18eab03f26d9a, type: 3}
+      propertyPath: _Damage
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1140173407298389926, guid: 55f3bf89f9f1b7845be18eab03f26d9a, type: 3}
+      propertyPath: _CrDamage
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1140173407298389926, guid: 55f3bf89f9f1b7845be18eab03f26d9a, type: 3}
+      propertyPath: _Strength
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 2772972754809145858, guid: 55f3bf89f9f1b7845be18eab03f26d9a, type: 3}
       propertyPath: m_Name
       value: Sword
@@ -1767,37 +1782,19 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2772972754809145858, guid: 55f3bf89f9f1b7845be18eab03f26d9a, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 6043070786532685482}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 55f3bf89f9f1b7845be18eab03f26d9a, type: 3}
 --- !u!114 &6043070786532685481 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1140173407298389926, guid: 55f3bf89f9f1b7845be18eab03f26d9a, type: 3}
   m_PrefabInstance: {fileID: 6043070786532685480}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 91394831}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f923666c45854b8fa6b0790aaf9f07ae, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Classes.Scripts.Sword
---- !u!114 &6043070786532685482
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 91394831}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f923666c45854b8fa6b0790aaf9f07ae, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Classes.Scripts.Sword
-  _ID: 0
-  _Name: Sword
-  _Damage: 1
 --- !u!1001 &6701509664599137010
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1902,6 +1899,10 @@ PrefabInstance:
     - target: {fileID: 4718915642876614382, guid: 325ee39faeb6c994d9ffc5ce15fb3598, type: 3}
       propertyPath: _Damage
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4718915642876614382, guid: 325ee39faeb6c994d9ffc5ce15fb3598, type: 3}
+      propertyPath: _Strength
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 7908787419919414318, guid: 325ee39faeb6c994d9ffc5ce15fb3598, type: 3}
       propertyPath: m_LocalScale.y
