@@ -2,8 +2,9 @@ using UnityEngine;
 
 namespace Classes.Scripts
 {
-    public class BaseClass 
+    public abstract class BaseClass
     {
-        
+        public abstract void Move(int speed);
+
     }
 }

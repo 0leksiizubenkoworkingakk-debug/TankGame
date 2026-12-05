@@ -8,6 +8,9 @@ public class BaseEnemy : MonoBehaviour
     // Поліморфізм
     
     [SerializeField] private int Hp;
+    
+    public int HP { get => Hp;  private set => Hp = value; }
+    
 
 
     public void Start()
@@ -20,9 +23,9 @@ public class BaseEnemy : MonoBehaviour
     }
 
 
-    public void Move(int speed)
+    public virtual void Move(int speed)
     {
-        ///
+       
         /// дії для руху
     }
 

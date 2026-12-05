@@ -1,22 +1,37 @@
+using System.Collections.Generic;
+using NUnit.Framework;
 using UnityEngine;
 
 public class GameManagerClass : MonoBehaviour
 {
-    public BaseEnemy Enemy;
-    public FlyEnemy FlyEnemy;
+    
+
+
+    public List<BaseEnemy> Enemyes;
 
     private void Start()
     {
-        Enemy.Move(5);
-        Enemy.Attack();
-        Enemy.Patrol();
-        Enemy.ChangeHP();
         
         
         
-        FlyEnemy.Move();
-        FlyEnemy.Attack();
-        FlyEnemy.Patrol();
-        FlyEnemy.ChangeHP();
+      
+
+
+        for (int i = 0; i < Enemyes.Count; i++)
+        {
+            // i = 0
+            //i = 1
+            // i = 2
+            Enemyes[i].Move(5);
+            Enemyes[i].Attack();
+            Enemyes[i].Patrol();
+            Enemyes[i].ChangeHP();
+
+
+            var hp = Enemyes[i].HP;
+            //Enemyes[i].HP = 5;
+        }
+        
+        
     }
 }
