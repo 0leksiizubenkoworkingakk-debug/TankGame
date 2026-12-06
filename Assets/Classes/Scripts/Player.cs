@@ -46,9 +46,9 @@ namespace Classes.Scripts
             Debug.Log($"<color=#00FF00>Aктивна зброя  {_weapon[_currentWeapon].Name}</color>");
         }
 
-        private void AttackEnemy()
+        public void AttackEnemy()
         {
-            _weapon[_currentWeapon].Attack();
+            var damage = _weapon[_currentWeapon].Attack();
            
             
             
@@ -56,7 +56,7 @@ namespace Classes.Scripts
             
             if (_weapon[_currentWeapon] is IDamageble damageble)
             {
-                damageble.Damage();
+                damageble.Damage(1);
             }
             
             if (_weapon[_currentWeapon] is ICritical critical)

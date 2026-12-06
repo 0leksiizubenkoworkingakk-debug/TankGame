@@ -8,12 +8,12 @@ namespace Classes.Scripts
         [SerializeField] private int _CrDamage;
         
         public int CrDamage {get => _CrDamage;  set => _CrDamage = value;}
-        public override void Attack()
+        /*public override void Attack()
         {
             Debug.Log($"<color=#00F0FF>Назва Зброї {Name}</color>");
             base.Attack();
             
-        }
+        }*/
 
         
         public void SetCrDamage()

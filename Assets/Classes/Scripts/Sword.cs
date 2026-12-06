@@ -10,7 +10,7 @@ namespace Classes.Scripts
         public int CrDamage {get => _CrDamage;  set => _CrDamage = value;}
         
         
-        public void Damage()
+        public void Damage(int damage)
         {
             Strength--;
             Debug.Log($"<color=#0000FF>Назва Зброї {Name}, пошкоджуємо на {1}, звлишилося міцьності {Strength}</color>");
@@ -18,12 +18,12 @@ namespace Classes.Scripts
         
         
 
-        public override void Attack()
+        /*public override void Attack()
         {
             Debug.Log($"<color=#0000FF>Назва Зброї {Name}</color>");
             base.Attack();
             
-        }
+        }*/
         
         public void SetCrDamage()
         {
