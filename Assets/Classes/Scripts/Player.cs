@@ -13,20 +13,20 @@ namespace Classes.Scripts
         
         [SerializeField] private List<Weapon> _weapon;
         
-        [SerializeField] private Button _attack;
+        //[SerializeField] private Button _attack;
         [SerializeField] private Button _change;
 
         public void Start()
         {
             
-            _attack.onClick.AddListener(AttackEnemy);
+            //_attack.onClick.AddListener(AttackEnemy);
             _change.onClick.AddListener(ChangeWeapon);
             ChangeWeapon();
         }
 
         private void OnDestroy()
         {
-            _attack.onClick.RemoveListener(AttackEnemy);
+           // _attack.onClick.RemoveListener(AttackEnemy);
             _change.onClick.RemoveListener(ChangeWeapon);
         }
 
@@ -46,9 +46,9 @@ namespace Classes.Scripts
             Debug.Log($"<color=#00FF00>Aктивна зброя  {_weapon[_currentWeapon].Name}</color>");
         }
 
-        private void AttackEnemy()
+        public int AttackEnemy()
         {
-            _weapon[_currentWeapon].Attack();
+            var damage = _weapon[_currentWeapon].Attack();
            
             
             
@@ -56,13 +56,15 @@ namespace Classes.Scripts
             
             if (_weapon[_currentWeapon] is IDamageble damageble)
             {
-                damageble.Damage();
+                damageble.Damage(1);
             }
             
             if (_weapon[_currentWeapon] is ICritical critical)
             {
                 critical.SetCrDamage();
             }
+            
+            return damage;
         }
     }
 }

@@ -7,17 +7,10 @@ public class SwiimEnemy : BaseEnemy
         ///
         /// обираємо іншу поверхню
         
-        base.Move(speed);
-    }
-    
-    
-    public  void Move(int speed, int serfase)
-    {
-        ///
-        /// обираємо іншу поверхню
         
-        base.Move(speed);
     }
+    
+    
     
     
 }

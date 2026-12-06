@@ -14,9 +14,10 @@ namespace Classes.Scripts
         public string Name {get => _Name; protected set => _Name = value;}
         public int Damage {get => _Damage; protected set => _Damage = value;}
 
-        public virtual void Attack()
+        public virtual int Attack()
         {
             Debug.Log($"<color=#FF0000>Пошкодження ворога  {Damage}</color>");
+            return _Damage;
         }
     }
 }

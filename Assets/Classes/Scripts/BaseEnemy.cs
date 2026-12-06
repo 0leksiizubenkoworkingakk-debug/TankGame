@@ -1,7 +1,9 @@
 using System;
+using Classes.Scripts;
+using DefaultNamespace;
 using UnityEngine;
 
-public class BaseEnemy : MonoBehaviour
+public class BaseEnemy : MonoBehaviour, IDamageble
 {
     // Инкопсулція
     // Наслідування
@@ -9,7 +11,7 @@ public class BaseEnemy : MonoBehaviour
     
     [SerializeField] private int Hp;
     
-    public int HP { get => Hp;  private set => Hp = value; }
+    public int Strength { get => Hp; set => Hp = value; }
     
 
 
@@ -39,26 +41,27 @@ public class BaseEnemy : MonoBehaviour
         //може патрулювати
     }
 
-    public void ChangeHP()
-    {
-        //зменшує HP
-        Hp--;
-
-        if (Hp == 0)
-        {
-            Death();
-        }
-    }
+    
 
 
 
     private void Death()
     {
         //знищує ворога
+        Destroy(gameObject);
+    }
+
+    public void Damage(int damage)
+    {
+        //зменшує HP
+        Hp = Hp - damage;
+
+        if (Hp <= 0)
+        {
+            Death();
+        }
         
-        
-        
-       
+        Debug.Log($"HP == {Hp}");
     }
 }
 

@@ -122,6 +122,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3862269046885631415}
   - component: {fileID: 6969195197801851998}
+  - component: {fileID: 2650993957536381555}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -162,6 +163,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 902653b8ea3f87546992af19425bcd43, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Classes.Player
+  _weapon: []
+  _attack: {fileID: 0}
+  _change: {fileID: 0}
+--- !u!114 &2650993957536381555
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2380863818967028732}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29b340e7fb3c424c82b957303d354a67, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Classes.Scripts.DamageShooter
+  _aimCamera: {fileID: 0}
+  _distance: 100
 --- !u!1 &2510109936931775181
 GameObject:
   m_ObjectHideFlags: 0
