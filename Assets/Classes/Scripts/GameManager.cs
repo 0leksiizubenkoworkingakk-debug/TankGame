@@ -25,10 +25,7 @@ public class GameManagerClass : MonoBehaviour
             Enemyes[i].Move(5);
             Enemyes[i].Attack();
             Enemyes[i].Patrol();
-            Enemyes[i].ChangeHP();
-
-
-            var hp = Enemyes[i].HP;
+            
             //Enemyes[i].HP = 5;
         }
         
