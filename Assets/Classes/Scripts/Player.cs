@@ -19,6 +19,7 @@ namespace Classes.Scripts
         public void Start()
         {
             
+            
             //_attack.onClick.AddListener(AttackEnemy);
             _change.onClick.AddListener(ChangeWeapon);
             ChangeWeapon();
