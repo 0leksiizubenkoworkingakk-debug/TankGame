@@ -34,15 +34,21 @@ namespace Classes.Scripts
         {
             _currentWeapon++;
             
-             // sword = 0
-             // bow = 1
-             // magic = 2
-             // ???? = 3
+             if (_currentWeapon >= _weapon.Count)
+             {
+                 _currentWeapon = 0;
+             }
+            
+             if (_weapon[_currentWeapon] is IDamageble damageble)
+             {
+                 if (damageble.Strength <= 0)
+                 {
+                     _weapon[_currentWeapon].gameObject.SetActive(false);
+                     ChangeWeapon();
+                 }
+             }
              
-            if (_currentWeapon > _weapon.Count)
-            {
-                _currentWeapon = 0;
-            }
+            
             Debug.Log($"<color=#00FF00>Aктивна зброя  {_weapon[_currentWeapon].Name}</color>");
         }
 
@@ -57,6 +63,12 @@ namespace Classes.Scripts
             if (_weapon[_currentWeapon] is IDamageble damageble)
             {
                 damageble.Damage(1);
+                
+                if (damageble.Strength <= 0)
+                {
+                    _weapon[_currentWeapon].gameObject.SetActive(false);
+                    ChangeWeapon();
+                }
             }
             
             if (_weapon[_currentWeapon] is ICritical critical)
