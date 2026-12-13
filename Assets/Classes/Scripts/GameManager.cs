@@ -1,4 +1,6 @@
 using System.Collections.Generic;
+using Assets.Classes.Scripts;
+using Classes.Scripts;
 using NUnit.Framework;
 using UnityEngine;
 
@@ -9,9 +11,11 @@ public class GameManagerClass : MonoBehaviour
 
     public List<BaseEnemy> Enemyes;
 
+    [SerializeField] private GameObject treasyrePrefab;
+
     private void Start()
     {
-        
+        BaseEnemy.OnTreasureSpaun += OnTreasureSpaun;
         
         
       
@@ -31,4 +35,15 @@ public class GameManagerClass : MonoBehaviour
         
         
     }
+
+    private void OnTreasureSpaun(int count, Vector3 position)
+    {
+        Debug.Log($"Treasure spaun count: {count}, position: {position}");
+        
+        var treasure = Instantiate(treasyrePrefab,position,Quaternion.identity).GetComponent<Treasure>();
+
+        treasure.SpawnTreasure(count);
+    }
+    
+   
 }

@@ -10,10 +10,12 @@ public class BaseEnemy : MonoBehaviour, IDamageble
     // Поліморфізм
     
     [SerializeField] private int Hp;
+    [SerializeField] private int _coin;
     
     public int Strength { get => Hp; set => Hp = value; }
     
     public static Action OnDeath;
+    public static Action<int, Vector3> OnTreasureSpaun;
 
     public void Start()
     {
@@ -49,6 +51,7 @@ public class BaseEnemy : MonoBehaviour, IDamageble
     {
         //знищує ворога
         OnDeath.Invoke();
+        OnTreasureSpaun.Invoke(_coin, transform.position);
         Destroy(gameObject);
     }
 
