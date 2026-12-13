@@ -37,11 +37,16 @@ namespace Classes.Scripts
 
             IDamageble target = hit.collider.GetComponentInParent<IDamageble>();
 
-            if (target != null)
+
+            
+            
+            if (target == null || hit.collider.TryGetComponent(out Weapon wiapon))
             {
-                var damage = _player.AttackEnemy();
-                target.Damage(damage);
+                return;
             }
+            
+            var damage = _player.AttackEnemy();
+            target.Damage(damage);
         }
     }
 }

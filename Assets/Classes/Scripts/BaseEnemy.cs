@@ -13,7 +13,7 @@ public class BaseEnemy : MonoBehaviour, IDamageble
     
     public int Strength { get => Hp; set => Hp = value; }
     
-
+    public static Action OnDeath;
 
     public void Start()
     {
@@ -48,6 +48,7 @@ public class BaseEnemy : MonoBehaviour, IDamageble
     private void Death()
     {
         //знищує ворога
+        OnDeath.Invoke();
         Destroy(gameObject);
     }
 

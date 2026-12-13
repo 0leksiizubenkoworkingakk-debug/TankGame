@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -10,28 +11,42 @@ namespace Classes.Scripts
     {
         
         private int _currentWeapon = -1;
+        private int _deathCunter = 0;
         
         [SerializeField] private List<Weapon> _weapon;
         
         //[SerializeField] private Button _attack;
-        [SerializeField] private Button _change;
+        //[SerializeField] private Button _change;
+        [SerializeField] private TextMeshProUGUI _counter;
 
         public void Start()
         {
-            
+            BaseEnemy.OnDeath += OnEnemyDeath;
+            _counter.text = "Enemy Death Counter = 0";
             //_attack.onClick.AddListener(AttackEnemy);
-            _change.onClick.AddListener(ChangeWeapon);
-            ChangeWeapon();
+            //_change.onClick.AddListener(ChangeWeapon);
+           
+            ChangeWeapon(1);
+        }
+        
+
+        private void OnEnemyDeath()
+        {
+            _deathCunter++;
+            _counter.text = "Enemy Death Counter = "+ _deathCunter; 
         }
 
         private void OnDestroy()
         {
            // _attack.onClick.RemoveListener(AttackEnemy);
-            _change.onClick.RemoveListener(ChangeWeapon);
+            //_change.onClick.RemoveListener(ChangeWeapon);
+            BaseEnemy.OnDeath -= OnEnemyDeath;
         }
 
-        private void ChangeWeapon()
+        public void ChangeWeapon(int value)
         {
+            value++;
+            
             _currentWeapon++;
             
              if (_currentWeapon >= _weapon.Count)
@@ -44,7 +59,7 @@ namespace Classes.Scripts
                  if (damageble.Strength <= 0)
                  {
                      _weapon[_currentWeapon].gameObject.SetActive(false);
-                     ChangeWeapon();
+                     ChangeWeapon(1);
                  }
              }
              
@@ -67,7 +82,7 @@ namespace Classes.Scripts
                 if (damageble.Strength <= 0)
                 {
                     _weapon[_currentWeapon].gameObject.SetActive(false);
-                    ChangeWeapon();
+                    ChangeWeapon(1);
                 }
             }
             
