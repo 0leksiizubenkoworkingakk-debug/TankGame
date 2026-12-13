@@ -50,8 +50,8 @@ public class BaseEnemy : MonoBehaviour, IDamageble
     private void Death()
     {
         //знищує ворога
-        OnDeath.Invoke();
-        OnTreasureSpaun.Invoke(_coin, transform.position);
+        OnDeath?.Invoke();
+        OnTreasureSpaun?.Invoke(_coin, transform.position);
         Destroy(gameObject);
     }
 
