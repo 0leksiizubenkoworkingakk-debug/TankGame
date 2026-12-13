@@ -1999,7 +1999,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 271438738399925132, guid: e14cb9b3665d90a47955118ebf6bbc84, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: -1.803
       objectReference: {fileID: 0}
     - target: {fileID: 271438738399925132, guid: e14cb9b3665d90a47955118ebf6bbc84, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2029,9 +2029,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7695391968097531193, guid: e14cb9b3665d90a47955118ebf6bbc84, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -2.34
+    - target: {fileID: 4077019506600332069, guid: e14cb9b3665d90a47955118ebf6bbc84, type: 3}
+      propertyPath: m_Mass
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077019506600332069, guid: e14cb9b3665d90a47955118ebf6bbc84, type: 3}
+      propertyPath: m_LinearDamping
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 4077019506600332069, guid: e14cb9b3665d90a47955118ebf6bbc84, type: 3}
+      propertyPath: m_AngularDamping
+      value: 15
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
