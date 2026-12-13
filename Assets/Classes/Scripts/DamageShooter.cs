@@ -6,13 +6,13 @@ namespace Classes.Scripts
     {
         [SerializeField] private Camera _aimCamera;
         [SerializeField, Min(0.1f)] private float _distance = 100f;
-        
+
         private Player _player;
 
         private void Awake()
         {
             _player = gameObject.GetComponent<Player>();
-            
+
             if (_aimCamera == null)
                 _aimCamera = Camera.main;
 
@@ -39,8 +39,7 @@ namespace Classes.Scripts
 
             if (target != null)
             {
-                var damage = _player.AttackEnemy();
-                target.Damage(damage);
+                target.Damage(2);
             }
         }
     }
